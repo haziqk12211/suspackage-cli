@@ -1,0 +1,9 @@
+extract:
+  zip_password: infected      # public password for encrypted test zip archives
+  max_files: 5000             # max archive entries scanned per package
+  max_py_bytes: 1000000       # skip single .py files larger than this
+  max_total_py_bytes: 6000000 # stop reading .py after this many bytes per package
+  popular_top_n: 1000         # typosquat targets: the most downloaded packages
+
+paths:
+  popular: data/top-pypi-packages.csv

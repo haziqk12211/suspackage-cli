@@ -1,0 +1,10 @@
+pandas
+numpy
+scipy
+rapidfuzz
+pyyaml
+requests
+scikit-learn
+xgboost
+joblib
+tqdm

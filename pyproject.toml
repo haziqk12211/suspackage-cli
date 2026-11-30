@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "suspackage-cli"
+version = "0.1.0"
+description = "ML CLI interceptor for typosquatted and slopsquatted PyPI package detection"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas",
+    "numpy",
+    "scipy",
+    "rapidfuzz",
+    "pyyaml",
+    "requests",
+    "scikit-learn",
+    "xgboost",
+    "joblib",
+    "tqdm",
+]
+
+[project.scripts]
+suspip = "suspackage.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

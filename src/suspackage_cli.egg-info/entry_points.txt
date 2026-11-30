@@ -1,0 +1,2 @@
+[console_scripts]
+suspip = suspackage.cli:main

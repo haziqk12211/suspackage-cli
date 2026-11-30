@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: suspackage-cli
+Version: 0.1.0
+Summary: ML CLI interceptor for typosquatted and slopsquatted PyPI package detection
+Requires-Python: >=3.11
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: scipy
+Requires-Dist: rapidfuzz
+Requires-Dist: pyyaml
+Requires-Dist: requests
+Requires-Dist: scikit-learn
+Requires-Dist: xgboost
+Requires-Dist: joblib
+Requires-Dist: tqdm
